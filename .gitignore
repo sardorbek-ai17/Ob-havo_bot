@@ -1,0 +1,49 @@
+# Virtual muhit
+.venv/
+venv/
+env/
+ENV/
+*.venv/
+
+# Maxfiy kalitlar va sozlamalar (BOT_TOKEN, DATABASE_URL va h.k.)
+.env
+.env.*
+!.env.example
+
+# Python kesh va kompilyatsiya fayllari
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+
+# Ma'lumotlar bazasi va lokal fayllar
+*.sqlite3
+*.sqlite3-journal
+*.db
+media/
+staticfiles/
+downloads/
+
+# Loglar va sessiyalar
+*.log
+*.session
+*.session-journal
+bot.pid
+
+# Test va linter keshlari
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# IDE, muharrir va OS fayllari
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
